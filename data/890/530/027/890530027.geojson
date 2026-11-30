@@ -14,6 +14,13 @@
     "lbl:bbox":"125.313747,24.745693,125.353747,24.785693",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6822158: \"Miyakojima\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6822158"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6822158,
         "gp:id":28379331,
         "qs_pg:id":1087990
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890530027,
-    "wof:lastmodified":1601423030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miyakojima",
     "wof:parent_id":1108743379,
     "wof:placetype":"locality",

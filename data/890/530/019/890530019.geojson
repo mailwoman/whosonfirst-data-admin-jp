@@ -14,6 +14,13 @@
     "lbl:bbox":"130.2435955,32.709386,130.2835955,32.749386",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612562: \"Unzen\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612562"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612562,
         "gp:id":28379309,
         "qs_pg:id":1087985
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890530019,
-    "wof:lastmodified":1601423060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unzen",
     "wof:parent_id":890524199,
     "wof:placetype":"locality",

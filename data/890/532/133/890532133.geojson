@@ -14,6 +14,13 @@
     "lbl:bbox":"139.890202,35.0040175,139.930202,35.0440175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612454: \"Minamib\u014ds\u014d\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612454"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612454,
         "gp:id":28379190,
         "qs_pg:id":899130
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890532133,
-    "wof:lastmodified":1601423028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Minamiboso",
     "wof:parent_id":1108741631,
     "wof:placetype":"locality",

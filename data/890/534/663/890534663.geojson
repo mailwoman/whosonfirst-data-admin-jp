@@ -14,6 +14,13 @@
     "lbl:bbox":"138.180626,34.594983,138.220626,34.634983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6822196: \"Omaezaki\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6822196"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +49,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6822196,
         "gp:id":28379360,
         "qs_pg:id":230591
     },
@@ -58,7 +66,7 @@
         }
     ],
     "wof:id":890534663,
-    "wof:lastmodified":1601423038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Omaezaki",
     "wof:parent_id":1108742207,
     "wof:placetype":"locality",

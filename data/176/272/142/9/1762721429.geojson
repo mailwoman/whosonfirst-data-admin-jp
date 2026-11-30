@@ -17,6 +17,13 @@
     "lbl:longitude":139.702082,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11808021: \"Shibuya\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11808021"
+        }
+    ],
     "meso:admin_1":"Tokyo To",
     "meso:gadm_admin":"Shibuya",
     "meso:gadm_hasc2":"NO DATA",
@@ -197,7 +204,9 @@
         1108741705
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":11808021
+    },
     "wof:coterminous":[
         1108741705
     ],
@@ -215,7 +224,7 @@
         }
     ],
     "wof:id":1762721429,
-    "wof:lastmodified":1641507167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shibuya",
     "wof:parent_id":102031307,
     "wof:placetype":"borough",

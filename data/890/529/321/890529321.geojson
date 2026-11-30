@@ -15,6 +15,13 @@
     "lbl:bbox":"132.378986,34.247431,132.418986,34.287431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11611950: \"Etajima\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11611950"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11611950,
         "gp:id":1117075,
         "qs_pg:id":896724
     },
@@ -56,7 +64,7 @@
         }
     ],
     "wof:id":890529321,
-    "wof:lastmodified":1601422992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Etajima",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -17,6 +17,13 @@
     "lbl:longitude":139.776435,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 10968247: \"Arakawa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/10968247"
+        }
+    ],
     "meso:admin_1":"Tokyo To",
     "meso:gadm_admin":"Arakawa",
     "meso:gadm_hasc2":"NO DATA",
@@ -101,7 +108,9 @@
         1108741717
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":10968247
+    },
     "wof:coterminous":[
         1108741717
     ],
@@ -119,7 +128,7 @@
         }
     ],
     "wof:id":1762721441,
-    "wof:lastmodified":1641507168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arakawa",
     "wof:parent_id":102031307,
     "wof:placetype":"borough",

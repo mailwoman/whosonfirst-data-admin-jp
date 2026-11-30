@@ -14,6 +14,13 @@
     "lbl:bbox":"133.425949,33.436937,133.465949,33.476937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612328: \"Tosa\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612328"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612328,
         "gp:id":1118390,
         "qs_pg:id":1118646
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890531039,
-    "wof:lastmodified":1601423059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tosa",
     "wof:parent_id":890535319,
     "wof:placetype":"locality",

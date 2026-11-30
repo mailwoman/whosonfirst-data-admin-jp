@@ -17,6 +17,13 @@
     "lbl:longitude":139.706577,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11790353: \"Shinjuku\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11790353"
+        }
+    ],
     "meso:admin_1":"Tokyo To",
     "meso:gadm_admin":"Shinjuku",
     "meso:gadm_hasc2":"NO DATA",
@@ -203,7 +210,9 @@
         1108741685
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":11790353
+    },
     "wof:coterminous":[
         1108741685
     ],
@@ -221,7 +230,7 @@
         }
     ],
     "wof:id":1762721409,
-    "wof:lastmodified":1641507168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shinjuku",
     "wof:parent_id":102031307,
     "wof:placetype":"borough",

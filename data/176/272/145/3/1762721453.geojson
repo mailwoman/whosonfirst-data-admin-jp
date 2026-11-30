@@ -17,6 +17,13 @@
     "lbl:longitude":139.875411,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11071717: \"Edogawe\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11071717"
+        }
+    ],
     "meso:admin_1":"Tokyo To",
     "meso:gadm_admin":"Edogawa",
     "meso:gadm_hasc2":"NO DATA",
@@ -74,7 +81,9 @@
         1108741729
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":11071717
+    },
     "wof:coterminous":[
         1108741729
     ],
@@ -92,7 +101,7 @@
         }
     ],
     "wof:id":1762721453,
-    "wof:lastmodified":1641507167,
+    "wof:lastmodified":1796066469,
     "wof:name":"Edogawa",
     "wof:parent_id":102031307,
     "wof:placetype":"borough",

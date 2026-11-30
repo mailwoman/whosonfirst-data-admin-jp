@@ -28,6 +28,12 @@
     "lbl:bbox":"130.79755,33.87867,130.83755,33.91867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr id=890523723 (concordances gn:id=1850331): \"890523723 | Tobata-ku | localadmin | 33.90111, 130.83483 | parent 890523793 Kitakyushu (county) | region 85672697 Fukuoka | gn:id=1850331\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -117,7 +123,11 @@
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
-        85632429
+        85632429,
+        85672697,
+        102191569,
+        890523723,
+        890523793
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -127,14 +137,18 @@
     "wof:geomhash":"0e4cc2f5a13d935ac3df901e9a03fdb1",
     "wof:hierarchy":[
         {
+            "continent_id":102191569,
             "country_id":85632429,
-            "locality_id":1209509387
+            "county_id":890523793,
+            "localadmin_id":890523723,
+            "locality_id":1209509387,
+            "region_id":85672697
         }
     ],
     "wof:id":1209509387,
-    "wof:lastmodified":1566725739,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ginza",
-    "wof:parent_id":85632429,
+    "wof:parent_id":890523723,
     "wof:placetype":"locality",
     "wof:repo":"whosonfirst-data-admin-jp",
     "wof:superseded_by":[],

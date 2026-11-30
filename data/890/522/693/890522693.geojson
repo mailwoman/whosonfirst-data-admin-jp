@@ -14,6 +14,13 @@
     "lbl:bbox":"135.329588,33.6470895,135.369588,33.6870895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1851936: \"Shirahama\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1851936"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1851936,
         "gp:id":1118197,
         "qs_pg:id":354746
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890522693,
-    "wof:lastmodified":1601423051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Shirahama",
     "wof:parent_id":1108742663,
     "wof:placetype":"locality",

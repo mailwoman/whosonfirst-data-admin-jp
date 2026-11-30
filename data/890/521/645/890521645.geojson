@@ -14,6 +14,13 @@
     "lbl:bbox":"135.744064,34.782879,135.784064,34.822879",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612555: \"Ky\u014dtanabe\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612555"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612555,
         "gp:id":15015498,
         "qs_pg:id":1251421
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890521645,
-    "wof:lastmodified":1601423020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kyotanabe",
     "wof:parent_id":1108742407,
     "wof:placetype":"locality",

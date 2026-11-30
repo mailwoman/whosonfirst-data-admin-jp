@@ -11,11 +11,36 @@
     "geom:longitude":135.499878,
     "gn:latitude":35.01481,
     "gn:longitude":135.67755,
+    "gn:population":50000,
     "iso:country":"JP",
-    "lbl:latitude":35.294952,
-    "lbl:longitude":135.499878,
+    "lbl:latitude":35.01481,
+    "lbl:longitude":135.67755,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 7303471: \"7303471\tArashiyama\tArashiyama\tArashijama,lan shan,\u0410\u0440\u0430\u0448\u0438\u044f\u043c\u0430,\u5d50\u5c71\t35.01481\t135.67755\tP\tPPL\tJP\t\t22\t1857906\t26108\t\t50000\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/7303471"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db spr id=890521503 (concordances gn:id=1849328): \"890521503 | Uky\u014d-ku | localadmin | parent 1108742393 Kyoto (county) | region 85672777 | gn:id=1849328\"",
+            "property":"wof:parent_id"
+        },
+        {
+            "citation":"GeoNames row 7303471: \"50000\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/7303471"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=102032241, name='Arashiyama', language='eng'): \"102032241 | Arashiyama | eng | variant | official 0 | wof\"",
+            "property":"name:eng_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row db/wof/admin-global-priority.db names (id=102032241, name='Kyoto/Arashiyama', language='eng'): \"102032241 | Kyoto/Arashiyama | eng | preferred | official 0 | wof\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mps:latitude":35.294952,
     "mps:longitude":135.499878,
     "mz:hierarchy_label":1,
@@ -34,10 +59,10 @@
         "Arashiyama"
     ],
     "name:eng_x_preferred":[
-        "Kyoto/Arashiyama"
+        "Arashiyama"
     ],
     "name:eng_x_variant":[
-        "Arashiyama"
+        "Kyoto/Arashiyama"
     ],
     "name:epo_x_preferred":[
         "Ara\u015dijama"
@@ -111,13 +136,15 @@
     "qs:source":"Nquattroshapes",
     "src:geom":"quattroshapes",
     "src:geom_alt":[],
-    "src:lbl_centroid":"mapshaper",
+    "src:lbl_centroid":"geonames",
+    "src:population":"geonames",
     "wd:wordcount":525,
     "wof:belongsto":[
-        102191569,
         85632429,
         85672777,
-        890520555
+        102191569,
+        890521503,
+        1108742393
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -132,16 +159,19 @@
         {
             "continent_id":102191569,
             "country_id":85632429,
-            "county_id":890520555,
+            "county_id":1108742393,
+            "localadmin_id":890521503,
             "locality_id":102032241,
             "region_id":85672777
         }
     ],
     "wof:id":102032241,
-    "wof:lastmodified":1690937635,
+    "wof:lastmodified":1796066469,
     "wof:name":"arashiyama",
-    "wof:parent_id":890520555,
+    "wof:parent_id":890521503,
     "wof:placetype":"locality",
+    "wof:population":50000,
+    "wof:population_rank":8,
     "wof:repo":"whosonfirst-data-admin-jp",
     "wof:superseded_by":[],
     "wof:supersedes":[],

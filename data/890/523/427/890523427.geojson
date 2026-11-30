@@ -14,6 +14,23 @@
     "lbl:bbox":"139.261063,36.415508,139.301063,36.455508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6822155: \"Midori\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6822155"
+        },
+        {
+            "citation":"GeoNames row 6822155: \"Midori\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6822155"
+        },
+        {
+            "citation":"GeoNames row 6822155: \"\u307f\u3069\u308a\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/6822155"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +64,10 @@
     "name:ukr_x_preferred":[
         "\u0413\u0440\u0456\u043d"
     ],
+    "name:und_x_variant":[
+        "Midori",
+        "\u307f\u3069\u308a"
+    ],
     "name:urd_x_preferred":[
         "\u06af\u0631\u06cc\u0646"
     ],
@@ -72,6 +93,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6822155,
         "gp:id":28379183,
         "qs_pg:id":369746
     },
@@ -88,7 +110,7 @@
         }
     ],
     "wof:id":890523427,
-    "wof:lastmodified":1636412955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Green",
     "wof:parent_id":1108740367,
     "wof:placetype":"locality",

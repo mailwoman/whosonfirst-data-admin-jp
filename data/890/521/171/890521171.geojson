@@ -14,6 +14,13 @@
     "lbl:bbox":"130.6332655,32.606121,130.6732655,32.646121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612554: \"Uki\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612554"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +49,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612554,
         "gp:id":28379312,
         "qs_pg:id":773187
     },
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":890521171,
-    "wof:lastmodified":1601423060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uki",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

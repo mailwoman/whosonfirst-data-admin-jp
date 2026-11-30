@@ -14,6 +14,13 @@
     "lbl:bbox":"130.422547,31.3573135,130.462547,31.3973135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612540: \"Minamikyushu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612540"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612540,
         "gp:id":90000248,
         "qs_pg:id":996894
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890528941,
-    "wof:lastmodified":1601423028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Minamikyushu",
     "wof:parent_id":890533891,
     "wof:placetype":"locality",

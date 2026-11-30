@@ -14,6 +14,13 @@
     "lbl:bbox":"140.631092,39.5964,140.671092,39.6364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612707: \"Semboku\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612707"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612707,
         "gp:id":28379160,
         "qs_pg:id":899125
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890532125,
-    "wof:lastmodified":1601423047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Semboku",
     "wof:parent_id":1108740057,
     "wof:placetype":"locality",

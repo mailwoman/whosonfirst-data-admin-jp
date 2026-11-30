@@ -14,6 +14,13 @@
     "lbl:bbox":"139.949253,39.144141,139.989253,39.184141",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6822198: \"Nikaho\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6822198"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6822198,
         "gp:id":28379337,
         "qs_pg:id":1264569
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890521787,
-    "wof:lastmodified":1601423035,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nikaho",
     "wof:parent_id":1108740055,
     "wof:placetype":"locality",

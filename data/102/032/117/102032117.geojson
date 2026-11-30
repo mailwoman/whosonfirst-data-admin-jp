@@ -29,6 +29,13 @@
     "lbl:longitude":139.437488,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11611642: \"Ayase\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11611642"
+        }
+    ],
     "mps:latitude":35.451102,
     "mps:longitude":139.437488,
     "mz:hierarchy_label":1,
@@ -245,7 +252,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6822127,
+        "gn:id":11611642,
         "wd:id":"Q792819",
         "wk:page":"Ayase, Kanagawa"
     },
@@ -269,7 +276,7 @@
         }
     ],
     "wof:id":102032117,
-    "wof:lastmodified":1706240252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayase",
     "wof:parent_id":890524717,
     "wof:placetype":"locality",

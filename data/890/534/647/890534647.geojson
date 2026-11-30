@@ -14,6 +14,23 @@
     "lbl:bbox":"135.049007,35.146166,135.089007,35.186166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612482: \"Tanba\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612482"
+        },
+        {
+            "citation":"GeoNames row 11612482: \"Tanba\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/11612482"
+        },
+        {
+            "citation":"GeoNames row 11612482: \"\u4e39\u6ce2\"",
+            "property":"name:und_x_variant",
+            "url":"https://www.geonames.org/11612482"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -25,6 +42,10 @@
     ],
     "name:jpn_x_preferred":[
         "\u4e39\u6ce2\u5e02"
+    ],
+    "name:und_x_variant":[
+        "Tanba",
+        "\u4e39\u6ce2"
     ],
     "qs:name":"\u4e39\u6ce2\u5e02",
     "qs:name_adm0":"\u65e5\u672c",
@@ -45,6 +66,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612482,
         "gp:id":28379250,
         "qs_pg:id":230584
     },
@@ -61,7 +83,7 @@
         }
     ],
     "wof:id":890534647,
-    "wof:lastmodified":1601423056,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamba",
     "wof:parent_id":890520099,
     "wof:placetype":"locality",

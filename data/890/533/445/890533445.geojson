@@ -14,6 +14,13 @@
     "lbl:bbox":"127.692266,26.131961,127.732266,26.171961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6822225: \"Yaese\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6822225"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6822225,
         "gp:id":28379333,
         "qs_pg:id":1289973
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890533445,
-    "wof:lastmodified":1601423071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yaese",
     "wof:parent_id":1108743443,
     "wof:placetype":"locality",

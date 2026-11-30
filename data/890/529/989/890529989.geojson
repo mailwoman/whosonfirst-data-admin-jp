@@ -14,6 +14,13 @@
     "lbl:bbox":"138.782969,35.700733,138.822969,35.740733",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 11612589: \"K\u014dsh\u016b\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/11612589"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,6 +52,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":11612589,
         "gp:id":28379213,
         "qs_pg:id":1087971
     },
@@ -61,7 +69,7 @@
         }
     ],
     "wof:id":890529989,
-    "wof:lastmodified":1601423018,
+    "wof:lastmodified":1796066469,
     "wof:name":"Koshu",
     "wof:parent_id":1108741939,
     "wof:placetype":"locality",

@@ -15,6 +15,16 @@
     "lbl:longitude":139.75391,
     "lbl:max_zoom":12.0,
     "lbl:min_zoom":5.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102031307 name=Pr\u00e4fektur Tokio language=deu privateuse=variant: \"The row means Tokyo Prefecture, a description of region 85672817, not a name of the city.\"",
+            "property":"name:deu_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=85672817 name=Tokyo: \"The city of Tokyo (its names rows describe the 23 wards area) is placed inside one of its own wards, Chiyoda, and its boroughs inherit that county.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":35.695126,
     "mps:longitude":139.75391,
     "mz:hierarchy_label":1,
@@ -169,8 +179,7 @@
         "Tokyo"
     ],
     "name:deu_x_variant":[
-        "Tokio",
-        "Pr\u00e4fektur Tokio"
+        "Tokio"
     ],
     "name:diq_x_preferred":[
         "Tokyo"
@@ -900,10 +909,9 @@
     "src:lbl_centroid":"mapshaper",
     "src:population":"geonames",
     "wof:belongsto":[
-        102191569,
         85632429,
         85672817,
-        1108741679
+        102191569
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -931,7 +939,6 @@
         {
             "continent_id":102191569,
             "country_id":85632429,
-            "county_id":1108741679,
             "locality_id":102031307,
             "region_id":85672817
         }
@@ -940,10 +947,10 @@
     "wof:lang":[
         "jpn"
     ],
-    "wof:lastmodified":1617130317,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Tokyo",
-    "wof:parent_id":1108741679,
+    "wof:parent_id":85672817,
     "wof:placetype":"locality",
     "wof:population":8336599,
     "wof:population_rank":13,
